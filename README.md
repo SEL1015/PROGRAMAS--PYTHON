@@ -1,5 +1,6 @@
 # Programas de la materia de computacion aplicada
-
+Selena Ruiz Dlegado 
+selena.ruizd@gmail.com
 ## Actividad 1
 -Programa 1 
 -Programa 2 
